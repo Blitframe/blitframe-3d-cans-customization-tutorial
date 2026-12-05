@@ -1,0 +1,74 @@
+{
+  "wild": {
+    "brandImage": "brand_wild.png",
+    "canColor": [
+      214,
+      10,
+      10
+    ],
+    "bgCenterColor": [
+      150,
+      26,
+      50
+    ],
+    "bgEdgeColor": [
+      46,
+      8,
+      18
+    ],
+    "bgText": "WILD",
+    "bgTextColor": [
+      215,
+      60,
+      88
+    ]
+  },
+  "juse": {
+    "brandImage": "brand_juse.png",
+    "canColor": [
+      245,
+      140,
+      10
+    ],
+    "bgCenterColor": [
+      190,
+      96,
+      12
+    ],
+    "bgEdgeColor": [
+      64,
+      28,
+      4
+    ],
+    "bgText": "JUSE",
+    "bgTextColor": [
+      250,
+      160,
+      50
+    ]
+  },
+  "snc": {
+    "brandImage": "brand_snc.png",
+    "canColor": [
+      22,
+      52,
+      160
+    ],
+    "bgCenterColor": [
+      26,
+      56,
+      150
+    ],
+    "bgEdgeColor": [
+      6,
+      14,
+      48
+    ],
+    "bgText": "SNC",
+    "bgTextColor": [
+      70,
+      120,
+      240
+    ]
+  }
+}
