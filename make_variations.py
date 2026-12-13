@@ -6,7 +6,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent
 EXPORT = ROOT / "export"
-API = "https://blitframe.codeartworks.com/v1"
+API = "https://api.blitframe.com/v1"
 KEY_FILE = Path.home() / ".blitframe" / "api_key.txt"
 STATE = ROOT / "cloud_project.json"
 PROJECT_NAME = "Can Customize"

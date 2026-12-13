@@ -26,7 +26,7 @@ Requires Python 3 and `requests`:
 pip install requests
 ```
 
-Save your Blitframe API key to `~/.blitframe/api_key.txt`, then run:
+Save your [Blitframe API key](https://app.blitframe.com/blitframe/api-keys) to `~/.blitframe/api_key.txt`, then run:
 
 ```
 python make_variations.py
@@ -82,7 +82,7 @@ from pathlib import Path
 
 import requests
 
-API = "https://blitframe.codeartworks.com/v1"
+API = "https://api.blitframe.com/v1"
 key = (Path.home() / ".blitframe" / "api_key.txt").read_text().strip()
 session = requests.Session()
 session.headers["Authorization"] = "Bearer " + key
