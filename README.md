@@ -14,6 +14,10 @@ This repository contains the After Effects export and the Python script from the
 | `make_variations.py` | Builds one data.json per variation, uploads the template, and renders the variations through the Blitframe API |
 | `rendered_videos/` | The three variations rendered by the Blitframe API with this script (1920x1080, 25 fps, 5 s) |
 
+## License
+
+The script and the other files in this repository are under the [MIT](LICENSE) license. The 3D assets and images in `export/images/` are not: the asset license below applies to them.
+
 ## Asset license
 
 All 3D assets and images in `export/images/` (the can model, the droplet textures and the brand textures) are the property of CodeArtworks Ltd. Commercial use of these assets is forbidden. They are included only for this tutorial and for experimental purposes.
