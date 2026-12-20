@@ -1,5 +1,7 @@
 # Can Customize: rendering 3D product variations with the Blitframe API
 
+[Blitframe](https://blitframe.com) is a cloud API and rendering engine that turns After Effects motion graphics into MP4, HLS, image frames and HTML5 ads. These are the files for the tutorial [Rendering 3D motion graphics with Blitframe](https://blitframe.com/blog/rendering-3d-motion-graphics-with-blitframe/).
+
 This repository contains the After Effects export and the Python script from the Blitframe tutorial on rendering variations of 3D motion content. One After Effects 2027 composition with a 3D drink can is exported once, and three branded variations (`wild`, `juse`, `snc`) are rendered in the cloud by changing the brand texture, the can color, the backdrop gradient and the headline in `data.json`.
 
 ## Contents
